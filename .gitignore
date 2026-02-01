@@ -121,3 +121,6 @@ dist
 # Brain Artifacts
 .brain/
 .gemini/
+
+# Documentation
+extra-docs/
